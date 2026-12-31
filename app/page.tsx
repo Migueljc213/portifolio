@@ -179,12 +179,10 @@ export default function Portfolio() {
                 </span>
               </h1>
               <p className="text-xl text-muted-foreground">
-                Desenvolvedor Backend com foco em Node.js, NestJS e TypeScript, construindo APIs
-                RESTful escaláveis, seguras e observáveis. Experiência com Docker, PostgreSQL e
-                Cloud AWS, com interesse forte em performance e confiabilidade.
+                Desenvolvedor Back-end | Node.js, NestJS, TypeScript | Segurança de Aplicações | AWS
               </p>
               <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
-                <span className="flex items-center gap-1"><MapPin className="h-4 w-4" /> Barra Mansa, RJ</span>
+                <span className="flex items-center gap-1"><MapPin className="h-4 w-4" /> Barra Mansa, RJ · Remoto</span>
                 <Link href="https://wa.me/5524999736248" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:text-green-600 transition-colors">
                   <Phone className="h-4 w-4" /> +55 (24) 99973-6248
                 </Link>
@@ -243,36 +241,7 @@ export default function Portfolio() {
             </h2>
             <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground animate-on-scroll transition-all duration-700 ease-out delay-200">
               <p className="text-base md:text-lg leading-relaxed">
-                Sou desenvolvedor back-end com foco em <span className="text-foreground font-medium">Node.js, NestJS e TypeScript</span>,
-                trabalhando hoje em plataformas SaaS em produção. A parte que mais me interessa é a que vem depois do
-                endpoint funcionar: performance, observabilidade e deploy confiável. Na{" "}
-                <span className="text-foreground font-medium">Frog Summit</span>, atuo no back-end de aplicações que
-                atendem cerca de <span className="text-foreground font-medium">3 mil usuários ativos por mês</span>.
-              </p>
-              <p className="text-base md:text-lg leading-relaxed">
-                O que construí por lá: integrações com as APIs de 9 plataformas de anúncio, uma API externa com
-                webhooks para clientes e boa parte do back-end do módulo financeiro. Também reduzi em <span className="text-foreground font-medium">~35%</span> o tempo
-                médio de resposta de endpoints críticos, otimizando queries em MySQL e aplicando cache com Redis;
-                encurtei o ciclo de deploy de 40 para menos de 10 minutos com CI/CD via GitHub Actions; levei a
-                cobertura de testes a mais de <span className="text-foreground font-medium">80%</span> nos módulos
-                críticos, o que derrubou cerca de 25% dos bugs em produção; e configurei observabilidade com{" "}
-                <span className="text-foreground font-medium">Prometheus, Grafana e AWS CloudWatch</span>.
-              </p>
-              <p className="text-base md:text-lg leading-relaxed">
-                Antes disso, na Brasmid, entreguei do zero três produtos digitais — dois sites institucionais e um
-                Micro-SaaS — atuando sozinho no front-end e no back-end de cada um. Foi onde aprendi a decidir rápido
-                e a conviver com as consequências da decisão.
-              </p>
-              <p className="text-base md:text-lg leading-relaxed">
-                Fora do trabalho, estudo <span className="text-foreground font-medium">Java e Spring Boot</span>. Meu
-                projeto atual é o TaskFlow: um sistema de gestão de tarefas em Spring Boot 3 que expõe API REST e
-                interface web a partir do mesmo back-end, com duas SecurityFilterChain separadas, máquina de estados
-                no domínio e testes em três níveis com JUnit, MockMvc e Testcontainers. Também estou me preparando
-                para a certificação <span className="text-foreground font-medium">AWS Solutions Architect – Associate</span>.
-              </p>
-              <p className="text-base md:text-lg leading-relaxed">
-                A direção que quero seguir é back-end com responsabilidade de infraestrutura e confiabilidade, com
-                interesse forte em segurança de aplicações.
+                Desenvolvedor back-end com mais de 2 anos de experiência em Node.js, NestJS e TypeScript, com foco em segurança de aplicações. Atuo no Frog Summit em plataformas SaaS com cerca de 3 mil usuários ativos por mês. Cuido do código até a produção: APIs e integrações, CI/CD, observabilidade e controles de segurança (permissões por funcionalidade com JWT e revogação imediata via Redis, credenciais no AWS Secrets Manager e trilha de auditoria). Tenho Fortinet NSE 3 e certificados da Cisco em cibersegurança e redes, e estudo OWASP Top 10. Estou me preparando para o AWS Solutions Architect – Associate. Busco back-end em times que tratam segurança como parte do desenvolvimento.
               </p>
             </div>
             {/* Destaques numéricos */}
@@ -312,37 +281,60 @@ export default function Portfolio() {
                     <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center shadow-md">
                       <div className="w-2 h-2 rounded-full bg-white"></div>
                     </div>
-                    <h4 className="font-semibold text-base">Desenvolvedor Back-end / Full Stack</h4>
+                    <h4 className="font-semibold text-base">Desenvolvedor Full Stack Júnior (foco em back-end)</h4>
                     <div className="flex items-center gap-1 text-sm font-medium text-purple-600 mt-0.5">
-                      <Building2 className="h-3.5 w-3.5" /> Frog Summit · cliente Publya
+                      <Building2 className="h-3.5 w-3.5" /> Frog Summit
                     </div>
                     <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Abr/2025 – Presente
+                      <Calendar className="h-3 w-3" /> Mar/2025 – Presente · Remoto
                     </div>
                     <p className="text-sm text-muted-foreground mt-2">
-                      Back-end de plataformas SaaS com ~3 mil usuários ativos/mês. Reduzi em ~35% o tempo de
-                      resposta de endpoints críticos (MySQL + Redis), encurtei o deploy de 40 para menos de
-                      10 min com CI/CD (GitHub Actions), elevei a cobertura de testes a 80%+ e implementei
-                      observabilidade com Prometheus, Grafana e AWS CloudWatch.
+                      Plataforma SaaS de mídia digital com cerca de 3 mil usuários ativos por mês.
                     </p>
                     <ul className="text-sm text-muted-foreground mt-3 list-disc pl-4 space-y-1.5">
                       <li>
-                        <span className="text-foreground font-medium">Relatórios de mídia:</span> integrei as APIs de 9 plataformas de anúncio (Meta, Google Ads, TikTok, LinkedIn, DV360, entre outras), padronizei as métricas de 8 delas e criei o Relatório Consolidado, com link público e filtros.
+                        <span className="text-foreground font-medium">Segurança:</span> permissões por funcionalidade e grupo com JWT e revogação imediata de acesso via Redis; credenciais migradas para o AWS Secrets Manager; trilha de auditoria do módulo financeiro com histórico de quem alterou cada registro.
                       </li>
                       <li>
-                        <span className="text-foreground font-medium">Coleta de dados:</span> workers que sincronizam campanhas de hora em hora e dados diariamente, sem duplicar registros, com painel de status da coleta.
+                        <span className="text-foreground font-medium">Back-end e integrações:</span> integração com as APIs de 9 plataformas de anúncio (Meta, Google Ads, TikTok, LinkedIn, DV360 e outras), com métricas padronizadas em um formato único e um relatório consolidado com link público e filtros; API externa para clientes, com autenticação por token, webhooks e portal de documentação da API; workers de sincronização horária e diária sem duplicar registros, com painel de status da coleta; módulo de gestão de campanhas construído do zero, com dados do HubSpot, KPIs, ritmo de gasto e alertas.
                       </li>
                       <li>
-                        <span className="text-foreground font-medium">API para clientes:</span> API externa, webhooks com headers personalizados e o portal de documentação docs.publya.com (Docusaurus).
+                        <span className="text-foreground font-medium">Financeiro:</span> boa parte do back-end do módulo, incluindo impostos, comissões, faturamento, notas fiscais e histórico de alterações.
                       </li>
                       <li>
-                        <span className="text-foreground font-medium">Gestão de campanhas (POP):</span> ajudei a construir o módulo do zero, com dados do HubSpot, KPIs, ritmo de gasto e alertas.
+                        <span className="text-foreground font-medium">Performance e entrega:</span> redução de cerca de 35% no tempo de resposta de endpoints críticos (queries MySQL e cache com Redis); deploy de 40 para menos de 10 minutos com CI/CD no GitHub Actions; cobertura de testes acima de 80% nos módulos críticos, com cerca de 25% menos bugs em produção; observabilidade com Prometheus, Grafana e AWS CloudWatch.
+                      </li>
+                    </ul>
+                    <p className="text-sm text-muted-foreground mt-2">
+                      Tecnologias: Node.js, NestJS, TypeScript, Vue.js, MySQL, Redis, AWS, Docker, GitHub Actions, Jest.
+                    </p>
+                  </div>
+                  <div className="relative pl-10">
+                    <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-pink-500 to-orange-400 flex items-center justify-center shadow-md">
+                      <div className="w-2 h-2 rounded-full bg-white"></div>
+                    </div>
+                    <h4 className="font-semibold text-base">Desenvolvedor Back-end</h4>
+                    <div className="flex items-center gap-1 text-sm font-medium text-pink-600 mt-0.5">
+                      <Building2 className="h-3.5 w-3.5" /> Freelancer
+                    </div>
+                    <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
+                      <Calendar className="h-3 w-3" /> Out/2024 – Dez/2024 · Remoto
+                    </div>
+                    <p className="text-sm text-muted-foreground mt-2">
+                      Projetos de back-end com foco em pagamentos e APIs:
+                    </p>
+                    <ul className="text-sm text-muted-foreground mt-3 list-disc pl-4 space-y-1.5">
+                      <li>
+                        <span className="text-foreground font-medium">Coluna Reta:</span> checkout transparente do Mercado Pago, webhooks, Node.js, Docker.
                       </li>
                       <li>
-                        <span className="text-foreground font-medium">Financeiro:</span> construí boa parte do back-end, incluindo impostos, comissões, faturamento, notas fiscais e histórico de alterações.
+                        <span className="text-foreground font-medium">GMG Mais Educação:</span> plataforma EAD em PHP e MySQL, matrícula liberada após o pagamento via webhooks do Mercado Pago.
                       </li>
                       <li>
-                        <span className="text-foreground font-medium">Segurança:</span> permissões por funcionalidade via JWT, com revogação imediata usando Redis, e credenciais no AWS Secrets Manager.
+                        <span className="text-foreground font-medium">IMW:</span> portal e painel de gestão institucional em Laravel e Node.js.
+                      </li>
+                      <li>
+                        <span className="text-foreground font-medium">AAPR:</span> CRM de gestão e agendamento para clínicas, NestJS, Next.js, TypeScript, PostgreSQL, Docker e Tailwind.
                       </li>
                     </ul>
                   </div>
@@ -350,33 +342,15 @@ export default function Portfolio() {
                     <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-blue-500 to-indigo-500 flex items-center justify-center shadow-md">
                       <div className="w-2 h-2 rounded-full bg-white"></div>
                     </div>
-                    <h4 className="font-semibold text-base">Desenvolvedor Full-Stack</h4>
+                    <h4 className="font-semibold text-base">Desenvolvedor Full Stack</h4>
                     <div className="flex items-center gap-1 text-sm font-medium text-blue-600 mt-0.5">
-                      <Building2 className="h-3.5 w-3.5" /> Brasmid Startup
+                      <Building2 className="h-3.5 w-3.5" /> Brasmid
                     </div>
                     <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Mai/2024 – Dez/2024
+                      <Calendar className="h-3 w-3" /> Mai/2024 – Dez/2024 · Freelance, remoto
                     </div>
                     <p className="text-sm text-muted-foreground mt-2">
-                      Entreguei do zero três produtos digitais — dois sites institucionais e um Micro-SaaS —
-                      atuando sozinho no front-end e no back-end de cada um, com PHP/Laravel, Node.js e
-                      Next.js/React.
-                    </p>
-                  </div>
-                  <div className="relative pl-10">
-                    <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-pink-500 to-orange-400 flex items-center justify-center shadow-md">
-                      <div className="w-2 h-2 rounded-full bg-white"></div>
-                    </div>
-                    <h4 className="font-semibold text-base">Liderança Técnica & Mentoria</h4>
-                    <div className="flex items-center gap-1 text-sm font-medium text-pink-600 mt-0.5">
-                      <Building2 className="h-3.5 w-3.5" /> Projeto AAP-VR
-                    </div>
-                    <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Jan/2024 – Abr/2024
-                    </div>
-                    <p className="text-sm text-muted-foreground mt-2">
-                      Liderança no desenvolvimento de um ERP com Next.js e NestJS. Definição de arquitetura
-                      e mentoria técnica de estagiários.
+                      Três produtos digitais do zero (dois sites institucionais e um Micro-SaaS), sozinho no front-end e no back-end; rotas de maior tráfego cerca de 30% mais rápidas (consultas e índices no PostgreSQL); deploy de 1 hora para menos de 15 minutos com Docker; cerca de 20% menos duplicação de código com Repository e Factory.
                     </p>
                   </div>
                 </div>
@@ -400,7 +374,7 @@ export default function Portfolio() {
                       <Building2 className="h-3.5 w-3.5" /> FAETERJ-Rio
                     </div>
                     <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Mar/2024 – Previsão: Jun/2026
+                      <Calendar className="h-3 w-3" /> Mar/2024 – Jun/2026 · Concluído
                     </div>
                     <p className="text-sm text-muted-foreground mt-2">
                       Curso superior com foco em desenvolvimento web, redes, banco de dados,
@@ -416,7 +390,7 @@ export default function Portfolio() {
                       <Building2 className="h-3.5 w-3.5" /> Escola DNC
                     </div>
                     <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Jan/2024 – Dez/2024
+                      <Calendar className="h-3 w-3" /> 2024
                     </div>
                     <p className="text-sm text-muted-foreground mt-2">
                       Formação intensiva em front-end com React e Next.js, back-end com Node.js
@@ -432,11 +406,20 @@ export default function Portfolio() {
                       <Building2 className="h-3.5 w-3.5" /> Hashtag Treinamentos
                     </div>
                     <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Out/2025 – Previsão: Mar/2026
+                      <Calendar className="h-3 w-3" /> Out/2025 – Mar/2026
                     </div>
                     <p className="text-sm text-muted-foreground mt-2">
                       Formação voltada à certificação AWS Solutions Architect – Associate.
                     </p>
+                  </div>
+                  <div className="relative pl-10">
+                    <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-rose-500 to-pink-500 flex items-center justify-center shadow-md">
+                      <div className="w-2 h-2 rounded-full bg-white"></div>
+                    </div>
+                    <h4 className="font-semibold text-base">Full Stack</h4>
+                    <div className="flex items-center gap-1 text-sm font-medium text-rose-600 mt-0.5">
+                      <Building2 className="h-3.5 w-3.5" /> Origamid
+                    </div>
                   </div>
                 </div>
               </div>
@@ -456,49 +439,139 @@ export default function Portfolio() {
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
 
-            {/* Alura DevOps — em andamento */}
-            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-100 relative overflow-hidden">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-orange-400 to-amber-500" />
+            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-indigo-500" />
               <CardHeader className="pb-3 pt-5">
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <p className="text-xs font-semibold text-orange-500 uppercase tracking-wide mb-1">Alura</p>
-                    <CardTitle className="text-base leading-tight">DevOps — Git, Linux, Docker & K8s</CardTitle>
+                    <p className="text-xs font-semibold text-teal-600 uppercase tracking-wide mb-1">Cisco</p>
+                    <CardTitle className="text-base leading-tight">Endpoint Security</CardTitle>
                   </div>
-                  <Badge className="bg-green-100 text-green-700 text-xs shrink-0 mt-0.5">Em andamento</Badge>
+                  <Badge className="bg-slate-100 text-slate-600 text-xs shrink-0 mt-0.5">Concluído</Badge>
                 </div>
               </CardHeader>
               <CardContent className="pb-4">
                 <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
-                  <Calendar className="h-3 w-3" /> Jun/2026 – Presente
+                  <Calendar className="h-3 w-3" /> Dez/2026
                 </p>
                 <div className="flex flex-wrap gap-1">
-                  {["Git", "Linux", "DevOps", "Docker", "Kubernetes"].map((t) => (
-                    <Badge key={t} variant="outline" className="text-xs border-orange-200 text-orange-700">{t}</Badge>
+                  {["Cybersecurity"].map((t) => (
+                    <Badge key={t} variant="outline" className="text-xs border-teal-200 text-teal-700">{t}</Badge>
                   ))}
                 </div>
               </CardContent>
             </Card>
 
-            {/* DIO — LLMs em andamento */}
-            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-200 relative overflow-hidden">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-violet-500 to-purple-600" />
+            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-indigo-500" />
               <CardHeader className="pb-3 pt-5">
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <p className="text-xs font-semibold text-violet-500 uppercase tracking-wide mb-1">DIO</p>
-                    <CardTitle className="text-base leading-tight">Fundamentos de LLMs</CardTitle>
+                    <p className="text-xs font-semibold text-teal-600 uppercase tracking-wide mb-1">Cisco</p>
+                    <CardTitle className="text-base leading-tight">Networking Devices and Initial Configuration</CardTitle>
                   </div>
-                  <Badge className="bg-green-100 text-green-700 text-xs shrink-0 mt-0.5">Em andamento</Badge>
+                  <Badge className="bg-slate-100 text-slate-600 text-xs shrink-0 mt-0.5">Concluído</Badge>
                 </div>
               </CardHeader>
               <CardContent className="pb-4">
                 <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
-                  <Calendar className="h-3 w-3" /> Jun/2026 – Presente
+                  <Calendar className="h-3 w-3" /> Set/2026
                 </p>
                 <div className="flex flex-wrap gap-1">
-                  {["LLMs", "Transformers", "Prompt Eng.", "RAG", "Fine-tuning"].map((t) => (
-                    <Badge key={t} variant="outline" className="text-xs border-violet-200 text-violet-700">{t}</Badge>
+                  {["Redes"].map((t) => (
+                    <Badge key={t} variant="outline" className="text-xs border-teal-200 text-teal-700">{t}</Badge>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-indigo-500" />
+              <CardHeader className="pb-3 pt-5">
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <p className="text-xs font-semibold text-teal-600 uppercase tracking-wide mb-1">Cisco</p>
+                    <CardTitle className="text-base leading-tight">Networking Basics</CardTitle>
+                  </div>
+                  <Badge className="bg-slate-100 text-slate-600 text-xs shrink-0 mt-0.5">Concluído</Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="pb-4">
+                <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
+                  <Calendar className="h-3 w-3" /> Ago/2026
+                </p>
+                <div className="flex flex-wrap gap-1">
+                  {["Redes"].map((t) => (
+                    <Badge key={t} variant="outline" className="text-xs border-teal-200 text-teal-700">{t}</Badge>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-indigo-500" />
+              <CardHeader className="pb-3 pt-5">
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <p className="text-xs font-semibold text-teal-600 uppercase tracking-wide mb-1">Cisco</p>
+                    <CardTitle className="text-base leading-tight">Introduction to Cybersecurity</CardTitle>
+                  </div>
+                  <Badge className="bg-slate-100 text-slate-600 text-xs shrink-0 mt-0.5">Concluído</Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="pb-4">
+                <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
+                  <Calendar className="h-3 w-3" /> Ago/2026
+                </p>
+                <div className="flex flex-wrap gap-1">
+                  {["Cybersecurity"].map((t) => (
+                    <Badge key={t} variant="outline" className="text-xs border-teal-200 text-teal-700">{t}</Badge>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-indigo-500" />
+              <CardHeader className="pb-3 pt-5">
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <p className="text-xs font-semibold text-teal-600 uppercase tracking-wide mb-1">Alura</p>
+                    <CardTitle className="text-base leading-tight">Formação DevOps</CardTitle>
+                  </div>
+                  <Badge className="bg-slate-100 text-slate-600 text-xs shrink-0 mt-0.5">Concluído</Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="pb-4">
+                <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
+                  <Calendar className="h-3 w-3" /> Mai – Ago/2026
+                </p>
+                <div className="flex flex-wrap gap-1">
+                  {["Terraform", "Ansible", "AWS", "Kafka", "Linux"].map((t) => (
+                    <Badge key={t} variant="outline" className="text-xs border-teal-200 text-teal-700">{t}</Badge>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-indigo-500" />
+              <CardHeader className="pb-3 pt-5">
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <p className="text-xs font-semibold text-teal-600 uppercase tracking-wide mb-1">DIO</p>
+                    <CardTitle className="text-base leading-tight">Bootcamp Santander 2026 — Automação com n8n</CardTitle>
+                  </div>
+                  <Badge className="bg-slate-100 text-slate-600 text-xs shrink-0 mt-0.5">Concluído</Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="pb-4">
+                <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
+                  <Calendar className="h-3 w-3" /> Set – Out/2026 · 26h
+                </p>
+                <div className="flex flex-wrap gap-1">
+                  {["n8n", "Automação"].map((t) => (
+                    <Badge key={t} variant="outline" className="text-xs border-teal-200 text-teal-700">{t}</Badge>
                   ))}
                 </div>
               </CardContent>
@@ -589,6 +662,9 @@ export default function Portfolio() {
                 </div>
               </CardHeader>
               <CardContent className="pb-4">
+                <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
+                  <Calendar className="h-3 w-3" /> Ago/2026 · válido até Ago/2027
+                </p>
                 <div className="flex flex-wrap gap-1">
                   {["Serverless", "Lambda", "AWS"].map((t) => (
                     <Badge key={t} variant="outline" className="text-xs border-amber-200 text-amber-700">{t}</Badge>
@@ -604,12 +680,15 @@ export default function Portfolio() {
                 <div className="flex items-start justify-between gap-2">
                   <div>
                     <p className="text-xs font-semibold text-red-600 uppercase tracking-wide mb-1">Fortinet</p>
-                    <CardTitle className="text-base leading-tight">NSE 3 — Cybersecurity</CardTitle>
+                    <CardTitle className="text-base leading-tight">NSE 3 Certified in Cybersecurity</CardTitle>
                   </div>
                   <Badge className="bg-slate-100 text-slate-600 text-xs shrink-0 mt-0.5">Concluído</Badge>
                 </div>
               </CardHeader>
               <CardContent className="pb-4">
+                <p className="text-xs text-muted-foreground mb-3 flex items-center gap-1">
+                  <Calendar className="h-3 w-3" /> Jul/2026 · válido até Jul/2028
+                </p>
                 <div className="flex flex-wrap gap-1">
                   {["Cybersecurity", "Networking", "Security Fundamentals"].map((t) => (
                     <Badge key={t} variant="outline" className="text-xs border-red-200 text-red-700">{t}</Badge>
@@ -710,73 +789,62 @@ export default function Portfolio() {
                 </CardFooter>
               </Card>
 
-              {/* Gerador de Currículos — 2 SVGs */}
-              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-200">
+              {/* AAPR — CRM para clínicas */}
+              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-450">
                 <ProjectImageCarousel
-                  images={["/projects/curriculos-1.svg", "/projects/curriculos-2.svg"]}
-                  alt="Gerador de Currículos"
+                  images={["/projects/aapr-1.svg"]}
+                  alt="AAPR — CRM para clínicas"
                 />
                 <CardHeader>
-                  <Badge className="w-fit text-xs bg-purple-100 text-purple-700 mb-1">Ferramenta · IA Generativa</Badge>
-                  <CardTitle>Gerador de Currículos com IA</CardTitle>
-                  <CardDescription>CV personalizado por vaga em segundos, gerado por IA</CardDescription>
+                  <Badge className="w-fit text-xs bg-blue-100 text-blue-700 mb-1">Freelance · CRM</Badge>
+                  <CardTitle>AAPR — CRM para clínicas</CardTitle>
+                  <CardDescription>CRM de gestão e agendamentos para clínicas</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <div className="flex flex-wrap gap-2 mb-4">
                     <Badge className="bg-black text-white hover:bg-gray-800">Next.js</Badge>
+                    <Badge className="bg-teal-100 text-teal-700 hover:bg-teal-200">Tailwind</Badge>
                     <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">TypeScript</Badge>
-                    <Badge className="bg-purple-100 text-purple-700 hover:bg-purple-200">Claude API</Badge>
-                    <Badge className="bg-pink-100 text-pink-700 hover:bg-pink-200">Puppeteer</Badge>
+                    <Badge className="bg-red-100 text-red-700 hover:bg-red-200">NestJS</Badge>
+                    <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200">PostgreSQL</Badge>
+                    <Badge className="bg-orange-100 text-orange-700 hover:bg-orange-200">REST</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">Docker</Badge>
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    Candidatos perdem horas adaptando currículos para cada vaga. Esta ferramenta usa a API do Claude para reescrever e personalizar o CV automaticamente com base na descrição da vaga, gerando um PDF pronto para envio.
+                    CRM de gestão e agendamentos para clínicas, com API REST em NestJS, front-end em Next.js, PostgreSQL e Docker.
                   </p>
                 </CardContent>
-                <CardFooter className="flex justify-between">
-                  <Button variant="outline" size="sm" asChild className="group-hover:border-blue-500 group-hover:text-blue-600 transition-colors duration-300">
-                    <Link href="https://github.com/Migueljc213/gerador-curriculo" target="_blank" rel="noopener noreferrer">
-                      <Github className="mr-2 h-4 w-4" />Código
-                    </Link>
-                  </Button>
-                  <Button size="sm" asChild className="bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 transition-all duration-300">
-                    <Link href="https://gerador-curriculo-23aw.vercel.app" target="_blank" rel="noopener noreferrer">
+                <CardFooter className="flex justify-end">
+                  <Button size="sm" asChild className="bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 transition-all duration-300">
+                    <Link href="https://app-cpsi-web-git-main-valmeidavrs-projects.vercel.app/" target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="mr-2 h-4 w-4" />Ver demo
                     </Link>
                   </Button>
                 </CardFooter>
               </Card>
 
-              {/* OmniPost AI — 1 SVG */}
-              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-300">
+              {/* Coluna Reta */}
+              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out">
                 <ProjectImageCarousel
-                  images={["/projects/omnipost-1.svg"]}
-                  alt="OmniPost AI"
+                  images={["/projects/coluna-reta-1.svg"]}
+                  alt="Coluna Reta"
                 />
                 <CardHeader>
-                  <Badge className="w-fit text-xs bg-cyan-100 text-cyan-700 mb-1">SaaS · Em Desenvolvimento</Badge>
-                  <CardTitle>OmniPost AI</CardTitle>
-                  <CardDescription>Gestão centralizada de conteúdo multimídia para equipes</CardDescription>
+                  <Badge className="w-fit text-xs bg-pink-100 text-pink-700 mb-1">Freelance · Pagamentos</Badge>
+                  <CardTitle>Coluna Reta</CardTitle>
+                  <CardDescription>Módulo de pagamentos com Mercado Pago</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <div className="flex flex-wrap gap-2 mb-4">
-                    <Badge className="bg-black text-white hover:bg-gray-800">Next.js</Badge>
-                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">TypeScript</Badge>
-                    <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200">Prisma</Badge>
-                    <Badge className="bg-green-100 text-green-700 hover:bg-green-200">PostgreSQL</Badge>
-                    <Badge className="bg-orange-100 text-orange-700 hover:bg-orange-200">AWS S3</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">Node.js</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">Docker</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">Mercado Pago</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">Webhooks</Badge>
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    Centraliza upload de mídia (AWS S3), agendamento de publicações e geração de copy via IA para equipes de marketing. Elimina o fluxo fragmentado entre múltiplas ferramentas.
+                    Checkout transparente do Mercado Pago com confirmação por webhooks.
                   </p>
                 </CardContent>
-                <CardFooter className="flex justify-between">
-                  <Button variant="outline" size="sm" asChild className="group-hover:border-blue-500 group-hover:text-blue-600 transition-colors duration-300">
-                    <Link href="https://github.com/Migueljc213/postagens_de_videos_back" target="_blank" rel="noopener noreferrer">
-                      <Github className="mr-2 h-4 w-4" />Código
-                    </Link>
-                  </Button>
-                  <Badge variant="outline" className="text-xs text-muted-foreground border-dashed">Em breve</Badge>
-                </CardFooter>
               </Card>
 
               {/* TaskFlow Java — 1 SVG */}
@@ -813,6 +881,75 @@ export default function Portfolio() {
                 </CardFooter>
               </Card>
 
+              {/* OmniPost AI — 1 SVG */}
+              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-300">
+                <ProjectImageCarousel
+                  images={["/projects/omnipost-1.svg"]}
+                  alt="OmniPost AI"
+                />
+                <CardHeader>
+                  <Badge className="w-fit text-xs bg-cyan-100 text-cyan-700 mb-1">SaaS · Em Desenvolvimento</Badge>
+                  <CardTitle>OmniPost AI</CardTitle>
+                  <CardDescription>Gestão centralizada de conteúdo multimídia para equipes</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    <Badge className="bg-black text-white hover:bg-gray-800">Next.js</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">TypeScript</Badge>
+                    <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200">Prisma</Badge>
+                    <Badge className="bg-green-100 text-green-700 hover:bg-green-200">PostgreSQL</Badge>
+                    <Badge className="bg-orange-100 text-orange-700 hover:bg-orange-200">AWS S3</Badge>
+                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    Centraliza upload de mídia (AWS S3), agendamento de publicações e geração de copy via IA para equipes de marketing. Elimina o fluxo fragmentado entre múltiplas ferramentas.
+                  </p>
+                </CardContent>
+                <CardFooter className="flex justify-between">
+                  <Button variant="outline" size="sm" asChild className="group-hover:border-blue-500 group-hover:text-blue-600 transition-colors duration-300">
+                    <Link href="https://github.com/Migueljc213/postagens_de_videos_back" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />Código
+                    </Link>
+                  </Button>
+                  <Badge variant="outline" className="text-xs text-muted-foreground border-dashed">Em breve</Badge>
+                </CardFooter>
+              </Card>
+
+              {/* Gerador de Currículos — 2 SVGs */}
+              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-200">
+                <ProjectImageCarousel
+                  images={["/projects/curriculos-1.svg", "/projects/curriculos-2.svg"]}
+                  alt="Gerador de Currículos"
+                />
+                <CardHeader>
+                  <Badge className="w-fit text-xs bg-purple-100 text-purple-700 mb-1">Ferramenta · IA Generativa</Badge>
+                  <CardTitle>Gerador de Currículos com IA</CardTitle>
+                  <CardDescription>CV personalizado por vaga em segundos, gerado por IA</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    <Badge className="bg-black text-white hover:bg-gray-800">Next.js</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">TypeScript</Badge>
+                    <Badge className="bg-purple-100 text-purple-700 hover:bg-purple-200">Claude API</Badge>
+                    <Badge className="bg-pink-100 text-pink-700 hover:bg-pink-200">Puppeteer</Badge>
+                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    Candidatos perdem horas adaptando currículos para cada vaga. Esta ferramenta usa a API do Claude para reescrever e personalizar o CV automaticamente com base na descrição da vaga, gerando um PDF pronto para envio.
+                  </p>
+                </CardContent>
+                <CardFooter className="flex justify-between">
+                  <Button variant="outline" size="sm" asChild className="group-hover:border-blue-500 group-hover:text-blue-600 transition-colors duration-300">
+                    <Link href="https://github.com/Migueljc213/gerador-curriculo" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />Código
+                    </Link>
+                  </Button>
+                  <Button size="sm" asChild className="bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 transition-all duration-300">
+                    <Link href="https://gerador-curriculo-23aw.vercel.app" target="_blank" rel="noopener noreferrer">
+                      <ExternalLink className="mr-2 h-4 w-4" />Ver demo
+                    </Link>
+                  </Button>
+                </CardFooter>
+              </Card>
+
               {/* GMG Educação — 1 imagem real */}
               <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-400">
                 <ProjectImageCarousel
@@ -821,7 +958,7 @@ export default function Portfolio() {
                 />
                 <CardHeader>
                   <Badge className="w-fit text-xs bg-pink-100 text-pink-700 mb-1">Freelance · Educação</Badge>
-                  <CardTitle>GMG+ Educação</CardTitle>
+                  <CardTitle>GMG Mais Educação</CardTitle>
                   <CardDescription>Plataforma de cursos online com painel multi-perfil</CardDescription>
                 </CardHeader>
                 <CardContent>
@@ -850,34 +987,30 @@ export default function Portfolio() {
                 </CardFooter>
               </Card>
 
-              {/* AAP-VR — 2 imagens reais */}
-              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out delay-450">
+              {/* IMW */}
+              <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group animate-on-scroll transition-all duration-700 ease-out">
                 <ProjectImageCarousel
-                  images={["/fotoAapvr.png", "/FotoImw.png"]}
-                  alt="Sistema AAP-VR"
+                  images={["/FotoImw.png"]}
+                  alt="IMW"
                 />
                 <CardHeader>
-                  <Badge className="w-fit text-xs bg-blue-100 text-blue-700 mb-1">ERP · Liderança Técnica</Badge>
-                  <CardTitle>Sistema de Gestão AAP-VR</CardTitle>
-                  <CardDescription>ERP para escola — clientes, agenda, caixa e presença</CardDescription>
+                  <Badge className="w-fit text-xs bg-pink-100 text-pink-700 mb-1">Freelance · Institucional</Badge>
+                  <CardTitle>IMW</CardTitle>
+                  <CardDescription>Portal e painel de gestão institucional</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <div className="flex flex-wrap gap-2 mb-4">
-                    <Badge className="bg-black text-white hover:bg-gray-800">Next.js</Badge>
-                    <Badge className="bg-teal-100 text-teal-700 hover:bg-teal-200">Tailwind</Badge>
-                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">TypeScript</Badge>
-                    <Badge className="bg-red-100 text-red-700 hover:bg-red-200">NestJS</Badge>
-                    <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200">Prisma</Badge>
-                    <Badge className="bg-orange-100 text-orange-700 hover:bg-orange-200">MySQL</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">Laravel</Badge>
+                    <Badge className="bg-sky-100 text-sky-700 hover:bg-sky-200">Node.js</Badge>
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    Assumi a liderança técnica para construir um ERP do zero: arquitetura NestJS + Next.js, módulos de clientes, agenda, caixa, turmas e controle de presença. Também mentorei dois estagiários ao longo do projeto.
+                    Portal e painel de gestão institucional desenvolvidos em Laravel e Node.js.
                   </p>
                 </CardContent>
-                <CardFooter className="flex justify-end">
-                  <Button size="sm" asChild className="bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 transition-all duration-300">
-                    <Link href="https://app-cpsi-web-git-main-valmeidavrs-projects.vercel.app/" target="_blank" rel="noopener noreferrer">
-                      <ExternalLink className="mr-2 h-4 w-4" />Ver demo
+                <CardFooter className="flex justify-between">
+                  <Button variant="outline" size="sm" asChild>
+                    <Link href="https://github.com/Migueljc213/imw" target="_blank" rel="noopener noreferrer">
+                      <Github className="mr-2 h-4 w-4" />Código
                     </Link>
                   </Button>
                 </CardFooter>
@@ -1209,6 +1342,10 @@ export default function Portfolio() {
                       github.com/Migueljc213
                     </Link>
                   </div>
+                  <div className="flex items-center gap-3">
+                    <MapPin className="h-5 w-5 text-indigo-600 shrink-0" />
+                    <p className="text-sm">Barra Mansa, RJ · Remoto</p>
+                  </div>
                 </CardContent>
               </Card>
               <Card className="border-none shadow-lg hover:shadow-xl transition-all duration-300 animate-on-scroll transition-all duration-700 ease-out delay-450">
@@ -1247,7 +1384,7 @@ export default function Portfolio() {
         <div className="container flex flex-col md:flex-row justify-between items-center gap-4">
           <div>
             <p className="text-sm text-muted-foreground">© {new Date().getFullYear()} José Miguel Cardozo. Todos os direitos reservados.</p>
-            <p className="text-xs text-muted-foreground mt-0.5">Desenvolvedor Full-Stack · Barra Mansa, RJ</p>
+            <p className="text-xs text-muted-foreground mt-0.5">Desenvolvedor Back-end | Node.js, NestJS, TypeScript | Segurança de Aplicações | AWS · Barra Mansa, RJ</p>
           </div>
           <div className="flex gap-4">
             <Link href="https://github.com/Migueljc213" target="_blank" rel="noopener noreferrer">

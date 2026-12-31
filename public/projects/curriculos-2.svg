@@ -16,22 +16,22 @@
   <rect x="184" y="52" width="428" height="90" fill="#7c3aed" rx="4"/>
   <rect x="184" y="118" width="428" height="24" fill="#7c3aed"/>
   <text x="398" y="88" fill="white" font-size="18" font-weight="bold" font-family="sans-serif" text-anchor="middle">JOSÉ MIGUEL CARDOZO</text>
-  <text x="398" y="108" fill="#e9d5ff" font-size="11" font-family="sans-serif" text-anchor="middle">Desenvolvedor Full-Stack Júnior</text>
+  <text x="398" y="108" fill="#e9d5ff" font-size="11" font-family="sans-serif" text-anchor="middle">Desenvolvedor Back-end</text>
   <text x="398" y="130" fill="#e9d5ff" font-size="9" font-family="sans-serif" text-anchor="middle">migueljccardozo@gmail.com  •  +55 (24) 99973-6248  •  Rio de Janeiro, RJ</text>
   <!-- Section: Resumo -->
   <text x="200" y="162" fill="#7c3aed" font-size="10" font-weight="bold" font-family="sans-serif">RESUMO PROFISSIONAL</text>
   <line x1="200" y1="166" x2="596" y2="166" stroke="#7c3aed" stroke-width="1"/>
-  <text x="200" y="180" fill="#374151" font-size="9" font-family="sans-serif">Desenvolvedor Full-Stack com experiência em sistemas escaláveis, APIs RESTful e interfaces</text>
+  <text x="200" y="180" fill="#374151" font-size="9" font-family="sans-serif">Desenvolvedor Back-end com experiência em sistemas escaláveis, APIs RESTful e interfaces</text>
   <text x="200" y="192" fill="#374151" font-size="9" font-family="sans-serif">modernas. Especializado em React, Next.js, NestJS e integrações com IA e Meta Ads API.</text>
   <!-- Section: Experiência -->
   <text x="200" y="212" fill="#7c3aed" font-size="10" font-weight="bold" font-family="sans-serif">EXPERIÊNCIA PROFISSIONAL</text>
   <line x1="200" y1="216" x2="596" y2="216" stroke="#7c3aed" stroke-width="1"/>
-  <text x="200" y="230" fill="#111827" font-size="10" font-weight="bold" font-family="sans-serif">Frog Summit — Desenvolvedor Júnior Full-Stack</text>
+  <text x="200" y="230" fill="#111827" font-size="10" font-weight="bold" font-family="sans-serif">Frog Summit — Desenvolvedor Full Stack Júnior</text>
   <text x="530" y="230" fill="#6b7280" font-size="9" font-family="sans-serif">Mar/2025 – Presente</text>
   <text x="206" y="242" fill="#374151" font-size="9" font-family="sans-serif">• Desenvolvimento de dashboards e pipelines de ingestão para Meta Ads, Google Ads e TikTok.</text>
   <text x="206" y="253" fill="#374151" font-size="9" font-family="sans-serif">• Code review constante e aplicação de SOLID e DDD.</text>
-  <text x="200" y="268" fill="#111827" font-size="10" font-weight="bold" font-family="sans-serif">Brasmid Startup — Desenvolvedor Júnior Full-Stack</text>
-  <text x="510" y="268" fill="#6b7280" font-size="9" font-family="sans-serif">Mai/2024 – Dez/2025</text>
+  <text x="200" y="268" fill="#111827" font-size="10" font-weight="bold" font-family="sans-serif">Brasmid — Desenvolvedor Full Stack</text>
+  <text x="510" y="268" fill="#6b7280" font-size="9" font-family="sans-serif">Mai/2024 – Dez/2024</text>
   <text x="206" y="280" fill="#374151" font-size="9" font-family="sans-serif">• Desenvolvimento full-cycle de plataformas Micro-SaaS com PHP/Laravel e Next.js.</text>
   <text x="206" y="291" fill="#374151" font-size="9" font-family="sans-serif">• Deploy em AWS, modelagem PostgreSQL e criação de APIs RESTful.</text>
   <!-- Section: Habilidades -->
@@ -44,8 +44,8 @@
   <!-- Section: Formação -->
   <text x="200" y="384" fill="#7c3aed" font-size="10" font-weight="bold" font-family="sans-serif">FORMAÇÃO</text>
   <line x1="200" y1="388" x2="596" y2="388" stroke="#7c3aed" stroke-width="1"/>
-  <text x="200" y="402" fill="#111827" font-size="9" font-weight="bold" font-family="sans-serif">Bacharelado em Sistemas para Internet — FAETERJ</text>
-  <text x="200" y="414" fill="#374151" font-size="9" font-family="sans-serif">Formação Full-Stack Developer — Escola DNC</text>
+  <text x="200" y="402" fill="#111827" font-size="9" font-weight="bold" font-family="sans-serif">Tecnólogo em Tecnologia da Informação — FAETERJ</text>
+  <text x="200" y="414" fill="#374151" font-size="9" font-family="sans-serif">Engenharia de Software — Escola DNC</text>
   <!-- Left panel (outside CV) - stats -->
   <rect x="16" y="56" width="154" height="70" rx="8" fill="#1a1030"/>
   <text x="24" y="76" fill="#94a3b8" font-size="10" font-family="sans-serif">ADAPTAÇÕES DA IA</text>

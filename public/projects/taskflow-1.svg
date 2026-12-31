@@ -19,7 +19,7 @@
   <text x="14" y="280" fill="#57534e" font-size="10" font-family="sans-serif">PROJETOS</text>
   <rect x="10" y="290" width="180" height="28" rx="4" fill="#1c1a00"/>
   <rect x="20" y="300" width="8" height="8" rx="2" fill="#22c55e"/>
-  <text x="36" y="309" fill="#e2e8f0" font-size="11" font-family="sans-serif">Sistema ERP</text>
+  <text x="36" y="309" fill="#e2e8f0" font-size="11" font-family="sans-serif">Sistema CRM</text>
   <rect x="10" y="324" width="180" height="28" rx="4" fill="#1c1a00"/>
   <rect x="20" y="334" width="8" height="8" rx="2" fill="#f59e0b"/>
   <text x="36" y="343" fill="#e2e8f0" font-size="11" font-family="sans-serif">API Gateway</text>
@@ -29,7 +29,7 @@
   <!-- Header -->
   <rect x="200" y="0" width="600" height="50" fill="#171200"/>
   <text x="220" y="22" fill="#78716c" font-size="10" font-family="sans-serif">PROJETO</text>
-  <text x="220" y="40" fill="white" font-size="15" font-weight="bold" font-family="sans-serif">Sistema ERP — Sprint 4</text>
+  <text x="220" y="40" fill="white" font-size="15" font-weight="bold" font-family="sans-serif">Sistema CRM — Sprint 4</text>
   <rect x="598" y="11" width="100" height="28" rx="6" fill="#f59e0b"/>
   <text x="648" y="30" fill="#0c0a00" font-size="12" font-weight="600" font-family="sans-serif" text-anchor="middle">+ Nova Tarefa</text>
   <rect x="706" y="11" width="82" height="28" rx="6" fill="#1c1a00" stroke="#292524" stroke-width="1"/>

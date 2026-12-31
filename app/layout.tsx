@@ -2,11 +2,13 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'José Miguel Cardozo — Dev Full-Stack',
+  title: 'José Miguel Cardozo — Desenvolvedor Back-end | Node.js, NestJS, TypeScript | Segurança de Aplicações | AWS',
   description:
-    'Portfólio de José Miguel Cardozo, Desenvolvedor Full-Stack Júnior especializado em React, Next.js, Node.js, NestJS e integrações com IA.',
+    'Desenvolvedor Back-end | Node.js, NestJS, TypeScript | Segurança de Aplicações | AWS',
   keywords: [
-    'Desenvolvedor Full-Stack',
+    'Desenvolvedor Back-end',
+    'Segurança de Aplicações',
+    'AWS',
     'React',
     'Next.js',
     'Node.js',
@@ -16,9 +18,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'José Miguel Cardozo' }],
   openGraph: {
-    title: 'José Miguel Cardozo — Dev Full-Stack',
+    title: 'José Miguel Cardozo — Desenvolvedor Back-end | Node.js, NestJS, TypeScript | Segurança de Aplicações | AWS',
     description:
-      'Portfólio com projetos reais em React, Next.js, NestJS, Java/Spring, Docker, AWS e IA.',
+      'Desenvolvedor Back-end | Node.js, NestJS, TypeScript | Segurança de Aplicações | AWS',
     type: 'website',
     locale: 'pt_BR',
   },
