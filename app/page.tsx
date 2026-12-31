@@ -250,7 +250,8 @@ export default function Portfolio() {
                 atendem cerca de <span className="text-foreground font-medium">3 mil usuários ativos por mês</span>.
               </p>
               <p className="text-base md:text-lg leading-relaxed">
-                O que construí por lá: reduzi em <span className="text-foreground font-medium">~35%</span> o tempo
+                O que construí por lá: integrações com as APIs de 9 plataformas de anúncio, uma API externa com
+                webhooks para clientes e boa parte do back-end do módulo financeiro. Também reduzi em <span className="text-foreground font-medium">~35%</span> o tempo
                 médio de resposta de endpoints críticos, otimizando queries em MySQL e aplicando cache com Redis;
                 encurtei o ciclo de deploy de 40 para menos de 10 minutos com CI/CD via GitHub Actions; levei a
                 cobertura de testes a mais de <span className="text-foreground font-medium">80%</span> nos módulos
@@ -311,9 +312,9 @@ export default function Portfolio() {
                     <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center shadow-md">
                       <div className="w-2 h-2 rounded-full bg-white"></div>
                     </div>
-                    <h4 className="font-semibold text-base">Desenvolvedor Backend</h4>
+                    <h4 className="font-semibold text-base">Desenvolvedor Back-end / Full Stack</h4>
                     <div className="flex items-center gap-1 text-sm font-medium text-purple-600 mt-0.5">
-                      <Building2 className="h-3.5 w-3.5" /> Frog Summit
+                      <Building2 className="h-3.5 w-3.5" /> Frog Summit · cliente Publya
                     </div>
                     <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
                       <Calendar className="h-3 w-3" /> Abr/2025 – Presente
@@ -324,6 +325,26 @@ export default function Portfolio() {
                       10 min com CI/CD (GitHub Actions), elevei a cobertura de testes a 80%+ e implementei
                       observabilidade com Prometheus, Grafana e AWS CloudWatch.
                     </p>
+                    <ul className="text-sm text-muted-foreground mt-3 list-disc pl-4 space-y-1.5">
+                      <li>
+                        <span className="text-foreground font-medium">Relatórios de mídia:</span> integrei as APIs de 9 plataformas de anúncio (Meta, Google Ads, TikTok, LinkedIn, DV360, entre outras), padronizei as métricas de 8 delas e criei o Relatório Consolidado, com link público e filtros.
+                      </li>
+                      <li>
+                        <span className="text-foreground font-medium">Coleta de dados:</span> workers que sincronizam campanhas de hora em hora e dados diariamente, sem duplicar registros, com painel de status da coleta.
+                      </li>
+                      <li>
+                        <span className="text-foreground font-medium">API para clientes:</span> API externa, webhooks com headers personalizados e o portal de documentação docs.publya.com (Docusaurus).
+                      </li>
+                      <li>
+                        <span className="text-foreground font-medium">Gestão de campanhas (POP):</span> ajudei a construir o módulo do zero, com dados do HubSpot, KPIs, ritmo de gasto e alertas.
+                      </li>
+                      <li>
+                        <span className="text-foreground font-medium">Financeiro:</span> construí boa parte do back-end, incluindo impostos, comissões, faturamento, notas fiscais e histórico de alterações.
+                      </li>
+                      <li>
+                        <span className="text-foreground font-medium">Segurança:</span> permissões por funcionalidade via JWT, com revogação imediata usando Redis, e credenciais no AWS Secrets Manager.
+                      </li>
+                    </ul>
                   </div>
                   <div className="relative pl-10">
                     <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-blue-500 to-indigo-500 flex items-center justify-center shadow-md">
