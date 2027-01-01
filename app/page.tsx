@@ -13,6 +13,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { Experience } from "@/components/experience";
 import {
   Github,
   Linkedin,
@@ -260,102 +261,11 @@ export default function Portfolio() {
           </div>
         </section>
 
-        {/* ── Experiência & Formação ── */}
-        <section id="experiencia" className="py-16 md:py-24 container">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 animate-on-scroll transition-all duration-700 ease-out">
-            <span className="bg-gradient-to-r from-pink-500 to-indigo-600 text-transparent bg-clip-text">
-              Experiência & Formação
-            </span>
-          </h2>
-          <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
-            {/* Experiência */}
-            <div className="animate-on-scroll transition-all duration-700 ease-out delay-150">
-              <h3 className="text-xl font-bold mb-8 flex items-center gap-2">
-                <Briefcase className="h-5 w-5 text-purple-600" />
-                Experiência Profissional
-              </h3>
-              <div className="relative">
-                <div className="absolute left-3 top-2 bottom-2 w-px bg-gradient-to-b from-purple-400 via-blue-400 to-pink-400"></div>
-                <div className="space-y-10">
-                  <div className="relative pl-10">
-                    <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center shadow-md">
-                      <div className="w-2 h-2 rounded-full bg-white"></div>
-                    </div>
-                    <h4 className="font-semibold text-base">Desenvolvedor Full Stack Júnior (foco em back-end)</h4>
-                    <div className="flex items-center gap-1 text-sm font-medium text-purple-600 mt-0.5">
-                      <Building2 className="h-3.5 w-3.5" /> Frog Summit
-                    </div>
-                    <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Mar/2025 – Presente · Remoto
-                    </div>
-                    <p className="text-sm text-muted-foreground mt-2">
-                      Plataforma SaaS de mídia digital com cerca de 3 mil usuários ativos por mês.
-                    </p>
-                    <ul className="text-sm text-muted-foreground mt-3 list-disc pl-4 space-y-1.5">
-                      <li>
-                        <span className="text-foreground font-medium">Segurança:</span> permissões por funcionalidade e grupo com JWT e revogação imediata de acesso via Redis; credenciais migradas para o AWS Secrets Manager; trilha de auditoria do módulo financeiro com histórico de quem alterou cada registro.
-                      </li>
-                      <li>
-                        <span className="text-foreground font-medium">Back-end e integrações:</span> integração com as APIs de 9 plataformas de anúncio (Meta, Google Ads, TikTok, LinkedIn, DV360 e outras), com métricas padronizadas em um formato único e um relatório consolidado com link público e filtros; API externa para clientes, com autenticação por token, webhooks e portal de documentação da API; workers de sincronização horária e diária sem duplicar registros, com painel de status da coleta; módulo de gestão de campanhas construído do zero, com dados do HubSpot, KPIs, ritmo de gasto e alertas.
-                      </li>
-                      <li>
-                        <span className="text-foreground font-medium">Financeiro:</span> boa parte do back-end do módulo, incluindo impostos, comissões, faturamento, notas fiscais e histórico de alterações.
-                      </li>
-                      <li>
-                        <span className="text-foreground font-medium">Performance e entrega:</span> redução de cerca de 35% no tempo de resposta de endpoints críticos (queries MySQL e cache com Redis); deploy de 40 para menos de 10 minutos com CI/CD no GitHub Actions; cobertura de testes acima de 80% nos módulos críticos, com cerca de 25% menos bugs em produção; observabilidade com Prometheus, Grafana e AWS CloudWatch.
-                      </li>
-                    </ul>
-                    <p className="text-sm text-muted-foreground mt-2">
-                      Tecnologias: Node.js, NestJS, TypeScript, Vue.js, MySQL, Redis, AWS, Docker, GitHub Actions, Jest.
-                    </p>
-                  </div>
-                  <div className="relative pl-10">
-                    <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-pink-500 to-orange-400 flex items-center justify-center shadow-md">
-                      <div className="w-2 h-2 rounded-full bg-white"></div>
-                    </div>
-                    <h4 className="font-semibold text-base">Desenvolvedor Back-end</h4>
-                    <div className="flex items-center gap-1 text-sm font-medium text-pink-600 mt-0.5">
-                      <Building2 className="h-3.5 w-3.5" /> Freelancer
-                    </div>
-                    <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Out/2024 – Dez/2024 · Remoto
-                    </div>
-                    <p className="text-sm text-muted-foreground mt-2">
-                      Projetos de back-end com foco em pagamentos e APIs:
-                    </p>
-                    <ul className="text-sm text-muted-foreground mt-3 list-disc pl-4 space-y-1.5">
-                      <li>
-                        <span className="text-foreground font-medium">Coluna Reta:</span> checkout transparente do Mercado Pago, webhooks, Node.js, Docker.
-                      </li>
-                      <li>
-                        <span className="text-foreground font-medium">GMG Mais Educação:</span> plataforma EAD em PHP e MySQL, matrícula liberada após o pagamento via webhooks do Mercado Pago.
-                      </li>
-                      <li>
-                        <span className="text-foreground font-medium">IMW:</span> portal e painel de gestão institucional em Laravel e Node.js.
-                      </li>
-                      <li>
-                        <span className="text-foreground font-medium">AAPR:</span> CRM de gestão e agendamento para clínicas, NestJS, Next.js, TypeScript, PostgreSQL, Docker e Tailwind.
-                      </li>
-                    </ul>
-                  </div>
-                  <div className="relative pl-10">
-                    <div className="absolute left-0 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-blue-500 to-indigo-500 flex items-center justify-center shadow-md">
-                      <div className="w-2 h-2 rounded-full bg-white"></div>
-                    </div>
-                    <h4 className="font-semibold text-base">Desenvolvedor Full Stack</h4>
-                    <div className="flex items-center gap-1 text-sm font-medium text-blue-600 mt-0.5">
-                      <Building2 className="h-3.5 w-3.5" /> Brasmid
-                    </div>
-                    <div className="flex items-center gap-1 text-xs text-muted-foreground mt-0.5">
-                      <Calendar className="h-3 w-3" /> Mai/2024 – Dez/2024 · Freelance, remoto
-                    </div>
-                    <p className="text-sm text-muted-foreground mt-2">
-                      Três produtos digitais do zero (dois sites institucionais e um Micro-SaaS), sozinho no front-end e no back-end; rotas de maior tráfego cerca de 30% mais rápidas (consultas e índices no PostgreSQL); deploy de 1 hora para menos de 15 minutos com Docker; cerca de 20% menos duplicação de código com Repository e Factory.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <Experience />
+
+        {/* ── Formação ── */}
+        <section id="formacao" className="py-16 md:py-24 container">
+          <div className="max-w-3xl mx-auto">
             {/* Formação */}
             <div className="animate-on-scroll transition-all duration-700 ease-out delay-300">
               <h3 className="text-xl font-bold mb-8 flex items-center gap-2">
